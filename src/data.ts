@@ -40,7 +40,7 @@ export const APP_MARK_PRESETS: AppMarketItem[] = [
   { id: 'm5', name: 'SLA Logistics Alerting & Delay Mitigation Knowledge Pack', developer: 'LogiBrain', icon: 'BookOpen', price: '$19/mo', rating: 4.7, category: 'Knowledge Pack', description: 'Pre-formatted FAQ knowledge base, standard response templates, or international shipping delays handbook enabling your AI Support to handle shipping interruptions.', installed: false }
 ];
 
-export const INDUSTRY_PRESETS: Record<IndustryType, {
+export const INDUSTRY_PRESETS: Record<string, {
   metrics: Metric[];
   products: ProductItem[];
   orders: OrderItem[];
@@ -72,7 +72,7 @@ export const INDUSTRY_PRESETS: Record<IndustryType, {
       { id: 'CUST-R002', name: 'Tiffany Vance', email: 'tiffany@vance-corp.com', phone: '+1 (555) 876-5432', tier: '白金会员', points: 450, tags: ['大宗采购', '企业客户', '高净值'], totalSpend: 449.00, orderCount: 1, status: 'active', createdAt: '2026-05-01 14:22' },
       { id: 'CUST-R003', name: 'William Wallace', email: 'will.scot@yahoo.com', phone: '+44 7911 123456', tier: '普通会员', points: 50, tags: ['高风险偏好', '退款争议'], totalSpend: 149.00, orderCount: 1, status: 'active', createdAt: '2026-05-18 11:05' },
       { id: 'CUST-R004', name: 'Sarah Connor', email: 's.connor@sky.net', phone: '+1 (555) 101-2029', tier: '钻石会员', points: 1250, tags: ['极客VIP', '极客买家'], totalSpend: 1350.00, orderCount: 3, status: 'active', createdAt: '2026-01-15 08:34' },
-      { id: 'CUST-R005', name: 'Marcus Wright', email: 'm.wright@project-angel.org', phone: '+1 (555) 404-5050', tier: '白银会员', points: 120, tags: ['新注册'], totalSpend: 120.00, orderCount: 1, status: 'inactive', createdAt: '2026-06-05 16:40' }
+      { id: 'CUST-R005', name: 'Mason Wright', email: 'm.wright@project-angel.org', phone: '+1 (555) 404-5050', tier: '白银会员', points: 120, tags: ['新注册'], totalSpend: 120.00, orderCount: 1, status: 'inactive', createdAt: '2026-06-05 16:40' }
     ],
     agents: [
       {
@@ -206,11 +206,11 @@ export const INDUSTRY_PRESETS: Record<IndustryType, {
       { id: 'p_e3', name: 'Personalized 1-on-1 AI Mentor Hours (10x)', sku: 'SKU-E304', stock: 1, minStockThreshold: 2, price: 1200.00, sales: 90, status: 'Low Stock' }
     ],
     orders: [
-      { id: '#ORD-2004', customerName: 'Sophia Patel', contact: 'sophia.patel@educate.io', total: 699.00, status: 'Pending', createdAt: '2026-06-07 20:10', riskScore: 2 },
+      { id: '#ORD-2004', customerName: 'Zara Patel', contact: 'zara.patel@educate.io', total: 699.00, status: 'Pending', createdAt: '2026-06-07 20:10', riskScore: 2 },
       { id: '#ORD-2003', customerName: 'Daniel Ko', contact: 'daniel@kocoding.dev', total: 249.00, status: 'AI Confirmed', createdAt: '2026-06-07 19:30', riskScore: 12 }
     ],
     customers: [
-      { id: 'CUST-E001', name: 'Sophia Patel', email: 'sophia.patel@educate.io', phone: '+1 (555) 301-4010', tier: '白金会员', points: 700, tags: ['训练营学员', '活跃讨论者'], totalSpend: 699.00, orderCount: 1, status: 'active', createdAt: '2026-05-10 11:45' },
+      { id: 'CUST-E001', name: 'Zara Patel', email: 'zara.patel@educate.io', phone: '+1 (555) 301-4010', tier: '白金会员', points: 700, tags: ['训练营学员', '活跃讨论者'], totalSpend: 699.00, orderCount: 1, status: 'active', createdAt: '2026-05-10 11:45' },
       { id: 'CUST-E002', name: 'Daniel Ko', email: 'daniel@kocoding.dev', phone: '+82 10-1234-5678', tier: '白银会员', points: 250, tags: ['独立开发者', '全栈精通'], totalSpend: 249.00, orderCount: 1, status: 'active', createdAt: '2026-06-01 16:15' },
       { id: 'CUST-E003', name: 'Grace Hopper', email: 'grace@co-compiler.org', phone: '+1 (555) 010-0101', tier: '钻石会员', points: 4200, tags: ['资深学术', '终身VIP'], totalSpend: 3200.00, orderCount: 5, status: 'active', createdAt: '2025-09-01 09:00' }
     ],
